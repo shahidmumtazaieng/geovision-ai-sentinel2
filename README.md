@@ -7,12 +7,6 @@ GeoVision AI is a production-ready geospatial deep learning platform designed to
 * **10 Land Cover Classes**: Annual Crop, Forest, Herbaceous Vegetation, Highway, Industrial, Pasture, Permanent Crop, Residential, River, and Sea/Lake.
 * **Interactive GIS UI**: An integrated Streamlit dashboard designed to showcase model metrics, explore Sentinel-2 class demographics, and perform drag-and-drop raster patch classification.
 
-<img width="1418" height="552" alt="image" src="https://github.com/user-attachments/assets/c5d2c937-586b-41e9-95d2-f8ea1e136a1f" />
-markdown_content = """# 🌍 GeoVision AI: Sentinel-2 Satellite Image Classification & Land Cover Intelligence Platform
-
-
-
-
 ---
 
 ## 🛠️ Repository Structure
@@ -47,9 +41,5 @@ streamlit run app.py
 * The underlying model adapts pre-trained **ImageNet feature extractors** coupled with customized fully connected layers, dropout regularization ($0.3$), and a final Softmax classifier.
 * Model evaluation charts, accuracy histories, and loss curves can be reviewed directly in the **Model Performance Metrics** section of the Streamlit application interface.
 """
+<img width="1418" height="552" alt="image" src="https://github.com/user-attachments/assets/c5d2c937-586b-41e9-95d2-f8ea1e136a1f" />
 
-# Save the README.md file
-with open('README.md', 'w', encoding='utf-8') as f:
-    f.write(markdown_content.strip())
-
-print("✔ README.md successfully updated and written to the workspace!")
